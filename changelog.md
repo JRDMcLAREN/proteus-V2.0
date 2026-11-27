@@ -2,7 +2,7 @@
 
 ## Proteus 2.0  - November 2026
  - 2-layer version
- - All passive components are size 0603 (uniform size)
+ - Almost all passive components are size 0603 (a uniform size, no more 0402)
  - MicroUSB socket added
  - Board completely redesigned; components, traces, etc.
  - 4x M3.5 mounting holes added

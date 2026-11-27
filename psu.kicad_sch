@@ -1815,6 +1815,11 @@
     (pin "1" (uuid 9c1ae41b-6ce5-4b42-ba9f-3de4e4141185))
     (pin "2" (uuid c7e4f332-e0b3-4a82-924d-c1e19cd37ab0))
     (instances
+      (project "psu"
+        (path "/7cbfce33-23b1-4da0-a6af-0cf31e154c00"
+          (reference "L1001") (unit 1)
+        )
+      )
       (project "proteus"
         (path "/da96cc1d-20c0-47ba-9881-2a73783a20fb/00000000-0000-0000-0000-00005da72eff"
           (reference "L1001") (unit 1)
@@ -1850,6 +1855,11 @@
     (pin "1" (uuid 1742ef84-b2c1-4797-acea-d38803289cda))
     (pin "2" (uuid 01bd062a-bf99-440b-b326-db77e1860b53))
     (instances
+      (project "psu"
+        (path "/7cbfce33-23b1-4da0-a6af-0cf31e154c00"
+          (reference "C1004") (unit 1)
+        )
+      )
       (project "proteus"
         (path "/da96cc1d-20c0-47ba-9881-2a73783a20fb/00000000-0000-0000-0000-00005da72eff"
           (reference "C1004") (unit 1)
@@ -1875,6 +1885,11 @@
     )
     (pin "1" (uuid 6f36b203-3041-46d1-8cc6-5c4b0fd85fe4))
     (instances
+      (project "psu"
+        (path "/7cbfce33-23b1-4da0-a6af-0cf31e154c00"
+          (reference "#PWR0102") (unit 1)
+        )
+      )
       (project "proteus"
         (path "/da96cc1d-20c0-47ba-9881-2a73783a20fb/00000000-0000-0000-0000-00005da72eff"
           (reference "#PWR0102") (unit 1)
@@ -1900,6 +1915,11 @@
     )
     (pin "1" (uuid ade5008e-460e-4e8a-a8e5-3b29f8720aa9))
     (instances
+      (project "psu"
+        (path "/7cbfce33-23b1-4da0-a6af-0cf31e154c00"
+          (reference "#PWR0103") (unit 1)
+        )
+      )
       (project "proteus"
         (path "/da96cc1d-20c0-47ba-9881-2a73783a20fb/00000000-0000-0000-0000-00005da72eff"
           (reference "#PWR0103") (unit 1)
@@ -1925,6 +1945,11 @@
     )
     (pin "1" (uuid 98dd056e-7701-4572-bbab-683801c96b6c))
     (instances
+      (project "psu"
+        (path "/7cbfce33-23b1-4da0-a6af-0cf31e154c00"
+          (reference "#PWR0105") (unit 1)
+        )
+      )
       (project "proteus"
         (path "/da96cc1d-20c0-47ba-9881-2a73783a20fb/00000000-0000-0000-0000-00005da72eff"
           (reference "#PWR0105") (unit 1)
@@ -1957,6 +1982,11 @@
     (pin "1" (uuid 238be9aa-9bad-4eb6-8983-4b26a9b2c229))
     (pin "2" (uuid dd1c42f4-5969-4b8b-9d1c-d7e9bdf35eb4))
     (instances
+      (project "psu"
+        (path "/7cbfce33-23b1-4da0-a6af-0cf31e154c00"
+          (reference "C1002") (unit 1)
+        )
+      )
       (project "proteus"
         (path "/da96cc1d-20c0-47ba-9881-2a73783a20fb/00000000-0000-0000-0000-00005da72eff"
           (reference "C1002") (unit 1)
@@ -1982,6 +2012,11 @@
     )
     (pin "1" (uuid 33bd966a-ccd8-4d04-99e0-a3871de671ff))
     (instances
+      (project "psu"
+        (path "/7cbfce33-23b1-4da0-a6af-0cf31e154c00"
+          (reference "#PWR0106") (unit 1)
+        )
+      )
       (project "proteus"
         (path "/da96cc1d-20c0-47ba-9881-2a73783a20fb/00000000-0000-0000-0000-00005da72eff"
           (reference "#PWR0106") (unit 1)
@@ -2014,6 +2049,11 @@
     (pin "1" (uuid 8650ae64-72e8-448e-a7e0-923be42f511f))
     (pin "2" (uuid c2de2802-c7fd-4314-a4bc-6e7ced755207))
     (instances
+      (project "psu"
+        (path "/7cbfce33-23b1-4da0-a6af-0cf31e154c00"
+          (reference "R1004") (unit 1)
+        )
+      )
       (project "proteus"
         (path "/da96cc1d-20c0-47ba-9881-2a73783a20fb/00000000-0000-0000-0000-00005da72eff"
           (reference "R1004") (unit 1)
@@ -2052,6 +2092,11 @@
     (pin "1" (uuid ae56ed63-9b59-4298-a608-6ace3667743b))
     (pin "2" (uuid 97e13396-df92-4acc-b0f7-ec153f3b7f9a))
     (instances
+      (project "psu"
+        (path "/7cbfce33-23b1-4da0-a6af-0cf31e154c00"
+          (reference "D1001") (unit 1)
+        )
+      )
       (project "proteus"
         (path "/da96cc1d-20c0-47ba-9881-2a73783a20fb/00000000-0000-0000-0000-00005da72eff"
           (reference "D1001") (unit 1)
@@ -2077,6 +2122,11 @@
     )
     (pin "1" (uuid a3e6a0e6-6236-4b8a-a9c0-b01d349f725b))
     (instances
+      (project "psu"
+        (path "/7cbfce33-23b1-4da0-a6af-0cf31e154c00"
+          (reference "#PWR01001") (unit 1)
+        )
+      )
       (project "proteus"
         (path "/da96cc1d-20c0-47ba-9881-2a73783a20fb/00000000-0000-0000-0000-00005da72eff"
           (reference "#PWR01001") (unit 1)
@@ -2109,6 +2159,11 @@
     (pin "1" (uuid 35bef070-a4fb-4b0a-a191-fd607a24b05f))
     (pin "2" (uuid 621ecba7-ed5a-4166-882f-2399c6146263))
     (instances
+      (project "psu"
+        (path "/7cbfce33-23b1-4da0-a6af-0cf31e154c00"
+          (reference "C1001") (unit 1)
+        )
+      )
       (project "proteus"
         (path "/da96cc1d-20c0-47ba-9881-2a73783a20fb/00000000-0000-0000-0000-00005da72eff"
           (reference "C1001") (unit 1)
@@ -2134,6 +2189,11 @@
     )
     (pin "1" (uuid 9f3392f7-6270-49b6-9354-afa4744c6f37))
     (instances
+      (project "psu"
+        (path "/7cbfce33-23b1-4da0-a6af-0cf31e154c00"
+          (reference "#PWR01017") (unit 1)
+        )
+      )
       (project "proteus"
         (path "/da96cc1d-20c0-47ba-9881-2a73783a20fb/00000000-0000-0000-0000-00005da72eff"
           (reference "#PWR01017") (unit 1)
@@ -2169,9 +2229,17 @@
     (property "possible_not_ext" "1" (at 93.345 29.21 0)
       (effects (font (size 1.27 1.27)) hide)
     )
+    (property "Mouser" "TFM322512ALMA2R2MTAA" (at 93.345 29.21 90)
+      (effects (font (size 1.27 1.27)) hide)
+    )
     (pin "1" (uuid eb708a76-3cec-45bb-909e-b6a2dc97bbaf))
     (pin "2" (uuid db1168c5-aad4-47b3-83ef-ce6f407a23c7))
     (instances
+      (project "psu"
+        (path "/7cbfce33-23b1-4da0-a6af-0cf31e154c00"
+          (reference "L1002") (unit 1)
+        )
+      )
       (project "proteus"
         (path "/da96cc1d-20c0-47ba-9881-2a73783a20fb/00000000-0000-0000-0000-00005da72eff"
           (reference "L1002") (unit 1)
@@ -2204,6 +2272,11 @@
     (pin "1" (uuid 8a4ce52f-8c0d-4c86-be4f-6ffd214201f6))
     (pin "2" (uuid ac840753-a6ad-42c3-bcdf-7c30311ad732))
     (instances
+      (project "psu"
+        (path "/7cbfce33-23b1-4da0-a6af-0cf31e154c00"
+          (reference "C1006") (unit 1)
+        )
+      )
       (project "proteus"
         (path "/da96cc1d-20c0-47ba-9881-2a73783a20fb/00000000-0000-0000-0000-00005da72eff"
           (reference "C1006") (unit 1)
@@ -2229,6 +2302,11 @@
     )
     (pin "1" (uuid 3c23409b-8727-4e02-be7d-9274e17882d3))
     (instances
+      (project "psu"
+        (path "/7cbfce33-23b1-4da0-a6af-0cf31e154c00"
+          (reference "#PWR0111") (unit 1)
+        )
+      )
       (project "proteus"
         (path "/da96cc1d-20c0-47ba-9881-2a73783a20fb/00000000-0000-0000-0000-00005da72eff"
           (reference "#PWR0111") (unit 1)
@@ -2268,6 +2346,11 @@
     (pin "8" (uuid 60844e9a-1a07-4aee-8227-89925aabdac8))
     (pin "9" (uuid 29494238-de9e-46e3-8cdc-c9a5c55ddf87))
     (instances
+      (project "psu"
+        (path "/7cbfce33-23b1-4da0-a6af-0cf31e154c00"
+          (reference "U1004") (unit 1)
+        )
+      )
       (project "proteus"
         (path "/da96cc1d-20c0-47ba-9881-2a73783a20fb/00000000-0000-0000-0000-00005da72eff"
           (reference "U1004") (unit 1)
@@ -2293,6 +2376,11 @@
     )
     (pin "1" (uuid 1f428c56-d53a-458a-9d77-5db7a89c1c50))
     (instances
+      (project "psu"
+        (path "/7cbfce33-23b1-4da0-a6af-0cf31e154c00"
+          (reference "#PWR01028") (unit 1)
+        )
+      )
       (project "proteus"
         (path "/da96cc1d-20c0-47ba-9881-2a73783a20fb/00000000-0000-0000-0000-00005da72eff"
           (reference "#PWR01028") (unit 1)
@@ -2318,6 +2406,11 @@
     )
     (pin "1" (uuid 7115e90a-6645-490a-8a7a-dd3c28cc5bbf))
     (instances
+      (project "psu"
+        (path "/7cbfce33-23b1-4da0-a6af-0cf31e154c00"
+          (reference "#PWR01034") (unit 1)
+        )
+      )
       (project "proteus"
         (path "/da96cc1d-20c0-47ba-9881-2a73783a20fb/00000000-0000-0000-0000-00005da72eff"
           (reference "#PWR01034") (unit 1)
@@ -2343,6 +2436,11 @@
     )
     (pin "1" (uuid 38b60654-3734-4448-bfed-65403400c941))
     (instances
+      (project "psu"
+        (path "/7cbfce33-23b1-4da0-a6af-0cf31e154c00"
+          (reference "#PWR01035") (unit 1)
+        )
+      )
       (project "proteus"
         (path "/da96cc1d-20c0-47ba-9881-2a73783a20fb/00000000-0000-0000-0000-00005da72eff"
           (reference "#PWR01035") (unit 1)
@@ -2375,6 +2473,11 @@
     (pin "1" (uuid b43ca946-b9ac-41d1-9103-038502f153e9))
     (pin "2" (uuid 914bf3cc-87c0-4559-a1ec-0a9d76dc5802))
     (instances
+      (project "psu"
+        (path "/7cbfce33-23b1-4da0-a6af-0cf31e154c00"
+          (reference "C1016") (unit 1)
+        )
+      )
       (project "proteus"
         (path "/da96cc1d-20c0-47ba-9881-2a73783a20fb/00000000-0000-0000-0000-00005da72eff"
           (reference "C1016") (unit 1)
@@ -2400,6 +2503,11 @@
     )
     (pin "1" (uuid bd10a70b-82cf-4868-aada-a1a0f2096535))
     (instances
+      (project "psu"
+        (path "/7cbfce33-23b1-4da0-a6af-0cf31e154c00"
+          (reference "#PWR01031") (unit 1)
+        )
+      )
       (project "proteus"
         (path "/da96cc1d-20c0-47ba-9881-2a73783a20fb/00000000-0000-0000-0000-00005da72eff"
           (reference "#PWR01031") (unit 1)
@@ -2432,6 +2540,11 @@
     (pin "1" (uuid f1178e36-96c6-46ab-ac96-8d789d11b234))
     (pin "2" (uuid af0c4d10-298e-4f06-990a-420f5babe024))
     (instances
+      (project "psu"
+        (path "/7cbfce33-23b1-4da0-a6af-0cf31e154c00"
+          (reference "C1015") (unit 1)
+        )
+      )
       (project "proteus"
         (path "/da96cc1d-20c0-47ba-9881-2a73783a20fb/00000000-0000-0000-0000-00005da72eff"
           (reference "C1015") (unit 1)
@@ -2457,6 +2570,11 @@
     )
     (pin "1" (uuid d0b44f59-7430-4e34-b1a3-2cfb5497c144))
     (instances
+      (project "psu"
+        (path "/7cbfce33-23b1-4da0-a6af-0cf31e154c00"
+          (reference "#PWR01030") (unit 1)
+        )
+      )
       (project "proteus"
         (path "/da96cc1d-20c0-47ba-9881-2a73783a20fb/00000000-0000-0000-0000-00005da72eff"
           (reference "#PWR01030") (unit 1)
@@ -2489,6 +2607,11 @@
     (pin "1" (uuid 6d3aec1a-6730-48c2-844e-c9e3090cf412))
     (pin "2" (uuid 2c697de1-770b-4a64-bedc-5a89d6a47e31))
     (instances
+      (project "psu"
+        (path "/7cbfce33-23b1-4da0-a6af-0cf31e154c00"
+          (reference "R1006") (unit 1)
+        )
+      )
       (project "proteus"
         (path "/da96cc1d-20c0-47ba-9881-2a73783a20fb/00000000-0000-0000-0000-00005da72eff"
           (reference "R1006") (unit 1)
@@ -2514,6 +2637,11 @@
     )
     (pin "1" (uuid d11e2e48-7627-402f-86e3-6df2700ab555))
     (instances
+      (project "psu"
+        (path "/7cbfce33-23b1-4da0-a6af-0cf31e154c00"
+          (reference "#PWR01038") (unit 1)
+        )
+      )
       (project "proteus"
         (path "/da96cc1d-20c0-47ba-9881-2a73783a20fb/00000000-0000-0000-0000-00005da72eff"
           (reference "#PWR01038") (unit 1)
@@ -2549,6 +2677,11 @@
     (pin "1" (uuid dad7911a-40b5-4e72-9211-fe87710a7138))
     (pin "2" (uuid 6c410d50-7459-459b-b78e-a270f3891840))
     (instances
+      (project "psu"
+        (path "/7cbfce33-23b1-4da0-a6af-0cf31e154c00"
+          (reference "D903") (unit 1)
+        )
+      )
       (project "proteus"
         (path "/da96cc1d-20c0-47ba-9881-2a73783a20fb/00000000-0000-0000-0000-00005da72eff"
           (reference "D903") (unit 1)
@@ -2574,6 +2707,11 @@
     )
     (pin "1" (uuid 3a20cc4f-5a6b-4509-9ac2-d24773794025))
     (instances
+      (project "psu"
+        (path "/7cbfce33-23b1-4da0-a6af-0cf31e154c00"
+          (reference "#PWR01029") (unit 1)
+        )
+      )
       (project "proteus"
         (path "/da96cc1d-20c0-47ba-9881-2a73783a20fb/00000000-0000-0000-0000-00005da72eff"
           (reference "#PWR01029") (unit 1)
@@ -2599,6 +2737,11 @@
     )
     (pin "1" (uuid b25fc287-9eb2-4db6-a97b-b8e529def797))
     (instances
+      (project "psu"
+        (path "/7cbfce33-23b1-4da0-a6af-0cf31e154c00"
+          (reference "#PWR01036") (unit 1)
+        )
+      )
       (project "proteus"
         (path "/da96cc1d-20c0-47ba-9881-2a73783a20fb/00000000-0000-0000-0000-00005da72eff"
           (reference "#PWR01036") (unit 1)
@@ -2624,6 +2767,11 @@
     )
     (pin "1" (uuid 9be76c52-1451-414e-afe4-8ad2db01f86f))
     (instances
+      (project "psu"
+        (path "/7cbfce33-23b1-4da0-a6af-0cf31e154c00"
+          (reference "#PWR01037") (unit 1)
+        )
+      )
       (project "proteus"
         (path "/da96cc1d-20c0-47ba-9881-2a73783a20fb/00000000-0000-0000-0000-00005da72eff"
           (reference "#PWR01037") (unit 1)
@@ -2656,6 +2804,11 @@
     (pin "1" (uuid 4f1d9ebb-8801-458f-9cd7-968f2357d62c))
     (pin "2" (uuid b00296c8-c39a-4d75-8900-92a60ebc82b9))
     (instances
+      (project "psu"
+        (path "/7cbfce33-23b1-4da0-a6af-0cf31e154c00"
+          (reference "C1018") (unit 1)
+        )
+      )
       (project "proteus"
         (path "/da96cc1d-20c0-47ba-9881-2a73783a20fb/00000000-0000-0000-0000-00005da72eff"
           (reference "C1018") (unit 1)
@@ -2681,6 +2834,11 @@
     )
     (pin "1" (uuid fb442a3d-9568-4f93-bd3d-c583dd478d53))
     (instances
+      (project "psu"
+        (path "/7cbfce33-23b1-4da0-a6af-0cf31e154c00"
+          (reference "#PWR01033") (unit 1)
+        )
+      )
       (project "proteus"
         (path "/da96cc1d-20c0-47ba-9881-2a73783a20fb/00000000-0000-0000-0000-00005da72eff"
           (reference "#PWR01033") (unit 1)
@@ -2713,6 +2871,11 @@
     (pin "1" (uuid 7d83610f-5440-4908-8042-df3eb18378e7))
     (pin "2" (uuid 59f601c3-a20a-4508-b77f-9277b409e058))
     (instances
+      (project "psu"
+        (path "/7cbfce33-23b1-4da0-a6af-0cf31e154c00"
+          (reference "C1017") (unit 1)
+        )
+      )
       (project "proteus"
         (path "/da96cc1d-20c0-47ba-9881-2a73783a20fb/00000000-0000-0000-0000-00005da72eff"
           (reference "C1017") (unit 1)
@@ -2738,6 +2901,11 @@
     )
     (pin "1" (uuid aa1993ca-b1e0-48e3-a757-d5b615438d7a))
     (instances
+      (project "psu"
+        (path "/7cbfce33-23b1-4da0-a6af-0cf31e154c00"
+          (reference "#PWR01032") (unit 1)
+        )
+      )
       (project "proteus"
         (path "/da96cc1d-20c0-47ba-9881-2a73783a20fb/00000000-0000-0000-0000-00005da72eff"
           (reference "#PWR01032") (unit 1)
@@ -2777,6 +2945,11 @@
     (pin "8" (uuid 8ee5c9b7-b465-4ebb-a32f-a273ef413e38))
     (pin "9" (uuid 724bdb99-8969-4543-b488-9ca64d5fc096))
     (instances
+      (project "psu"
+        (path "/7cbfce33-23b1-4da0-a6af-0cf31e154c00"
+          (reference "U1005") (unit 1)
+        )
+      )
       (project "proteus"
         (path "/da96cc1d-20c0-47ba-9881-2a73783a20fb/00000000-0000-0000-0000-00005da72eff"
           (reference "U1005") (unit 1)
@@ -2802,6 +2975,11 @@
     )
     (pin "1" (uuid a924654a-2084-4a06-986f-2ce9ebb1e3ec))
     (instances
+      (project "psu"
+        (path "/7cbfce33-23b1-4da0-a6af-0cf31e154c00"
+          (reference "#PWR01039") (unit 1)
+        )
+      )
       (project "proteus"
         (path "/da96cc1d-20c0-47ba-9881-2a73783a20fb/00000000-0000-0000-0000-00005da72eff"
           (reference "#PWR01039") (unit 1)
@@ -2834,6 +3012,11 @@
     (pin "1" (uuid 9f85c41e-cd89-4089-8a17-a5683000975c))
     (pin "2" (uuid 80f35da9-e269-4164-bde3-93f0ffcae4a2))
     (instances
+      (project "psu"
+        (path "/7cbfce33-23b1-4da0-a6af-0cf31e154c00"
+          (reference "R1007") (unit 1)
+        )
+      )
       (project "proteus"
         (path "/da96cc1d-20c0-47ba-9881-2a73783a20fb/00000000-0000-0000-0000-00005da72eff"
           (reference "R1007") (unit 1)
@@ -2848,10 +3031,10 @@
     (property "Reference" "C903" (at 237.236 35.0266 0)
       (effects (font (size 1.27 1.27)) (justify left))
     )
-    (property "Value" "4.7u" (at 237.236 37.338 0)
+    (property "Value" "10u" (at 237.236 37.338 0)
       (effects (font (size 1.27 1.27)) (justify left))
     )
-    (property "Footprint" "Capacitor_SMD:C_0603_1608Metric" (at 235.2802 40.005 0)
+    (property "Footprint" "Capacitor_SMD:C_1206_3216Metric" (at 235.2802 40.005 0)
       (effects (font (size 1.27 1.27)) hide)
     )
     (property "Datasheet" "~" (at 234.315 36.195 0)
@@ -2866,6 +3049,11 @@
     (pin "1" (uuid bb49f598-6578-4ed7-b94c-50e1467f79b2))
     (pin "2" (uuid 684089c9-5752-45f1-bb42-90ce4879a6c4))
     (instances
+      (project "psu"
+        (path "/7cbfce33-23b1-4da0-a6af-0cf31e154c00"
+          (reference "C903") (unit 1)
+        )
+      )
       (project "proteus"
         (path "/da96cc1d-20c0-47ba-9881-2a73783a20fb/00000000-0000-0000-0000-00005da72eff"
           (reference "C903") (unit 1)
@@ -2891,6 +3079,11 @@
     )
     (pin "1" (uuid bd617bad-9381-4407-8079-63c1ac3ab81c))
     (instances
+      (project "psu"
+        (path "/7cbfce33-23b1-4da0-a6af-0cf31e154c00"
+          (reference "#PWR0243") (unit 1)
+        )
+      )
       (project "proteus"
         (path "/da96cc1d-20c0-47ba-9881-2a73783a20fb/00000000-0000-0000-0000-00005da72eff"
           (reference "#PWR0243") (unit 1)
@@ -2927,6 +3120,11 @@
     (pin "2" (uuid 83b02d92-808b-4322-9bee-6bf9ac5bbcd2))
     (pin "3" (uuid f1c18439-be48-4e61-8683-600380581a41))
     (instances
+      (project "psu"
+        (path "/7cbfce33-23b1-4da0-a6af-0cf31e154c00"
+          (reference "D1") (unit 1)
+        )
+      )
       (project "proteus"
         (path "/da96cc1d-20c0-47ba-9881-2a73783a20fb/00000000-0000-0000-0000-00005da72eff"
           (reference "D1") (unit 1)
@@ -2952,6 +3150,11 @@
     )
     (pin "1" (uuid 424a600c-3e0f-48d6-84a9-5ff1987673eb))
     (instances
+      (project "psu"
+        (path "/7cbfce33-23b1-4da0-a6af-0cf31e154c00"
+          (reference "#FLG0101") (unit 1)
+        )
+      )
       (project "proteus"
         (path "/da96cc1d-20c0-47ba-9881-2a73783a20fb/00000000-0000-0000-0000-00005da72eff"
           (reference "#FLG0101") (unit 1)
@@ -2977,6 +3180,11 @@
     )
     (pin "1" (uuid 4ec02bef-1da8-4b1d-85bc-76784748a69f))
     (instances
+      (project "psu"
+        (path "/7cbfce33-23b1-4da0-a6af-0cf31e154c00"
+          (reference "#FLG0102") (unit 1)
+        )
+      )
       (project "proteus"
         (path "/da96cc1d-20c0-47ba-9881-2a73783a20fb/00000000-0000-0000-0000-00005da72eff"
           (reference "#FLG0102") (unit 1)
@@ -3002,6 +3210,11 @@
     )
     (pin "1" (uuid ad76291d-0bf4-4168-89b5-17ca09999009))
     (instances
+      (project "psu"
+        (path "/7cbfce33-23b1-4da0-a6af-0cf31e154c00"
+          (reference "#PWR0253") (unit 1)
+        )
+      )
       (project "proteus"
         (path "/da96cc1d-20c0-47ba-9881-2a73783a20fb/00000000-0000-0000-0000-00005da72eff"
           (reference "#PWR0253") (unit 1)
@@ -3027,6 +3240,11 @@
     )
     (pin "1" (uuid 6019a75f-86b3-4d4c-a2fb-36e3bacb1f3e))
     (instances
+      (project "psu"
+        (path "/7cbfce33-23b1-4da0-a6af-0cf31e154c00"
+          (reference "#FLG0112") (unit 1)
+        )
+      )
       (project "proteus"
         (path "/da96cc1d-20c0-47ba-9881-2a73783a20fb/00000000-0000-0000-0000-00005da72eff"
           (reference "#FLG0112") (unit 1)
@@ -3059,6 +3277,11 @@
     (pin "1" (uuid cbe095b9-b46f-460d-966c-6653e0884bff))
     (pin "2" (uuid 1e825e5c-00cf-4897-9d89-9201eab2601a))
     (instances
+      (project "psu"
+        (path "/7cbfce33-23b1-4da0-a6af-0cf31e154c00"
+          (reference "R906") (unit 1)
+        )
+      )
       (project "proteus"
         (path "/da96cc1d-20c0-47ba-9881-2a73783a20fb/00000000-0000-0000-0000-00005da72eff"
           (reference "R906") (unit 1)
@@ -3104,6 +3327,11 @@
     (pin "8" (uuid 2f7b429c-973d-4867-b5e8-ee495592a6d5))
     (pin "9" (uuid 9e806054-034b-4448-aca8-a3c569326f98))
     (instances
+      (project "psu"
+        (path "/7cbfce33-23b1-4da0-a6af-0cf31e154c00"
+          (reference "U903") (unit 1)
+        )
+      )
       (project "proteus"
         (path "/da96cc1d-20c0-47ba-9881-2a73783a20fb/00000000-0000-0000-0000-00005da72eff"
           (reference "U903") (unit 1)
@@ -3136,6 +3364,11 @@
     (pin "1" (uuid 52cec46b-45b0-4e45-ab9e-d879187aa4f3))
     (pin "2" (uuid f4175d94-e6a4-416a-b7fd-10ec04d74063))
     (instances
+      (project "psu"
+        (path "/7cbfce33-23b1-4da0-a6af-0cf31e154c00"
+          (reference "C904") (unit 1)
+        )
+      )
       (project "proteus"
         (path "/da96cc1d-20c0-47ba-9881-2a73783a20fb/00000000-0000-0000-0000-00005da72eff"
           (reference "C904") (unit 1)
@@ -3165,6 +3398,11 @@
     (pin "1" (uuid 69e6301f-1a15-409f-92b0-a5d7738f2765))
     (pin "2" (uuid 969e7046-da6c-41f4-9d54-1106fca49821))
     (instances
+      (project "psu"
+        (path "/7cbfce33-23b1-4da0-a6af-0cf31e154c00"
+          (reference "R908") (unit 1)
+        )
+      )
       (project "proteus"
         (path "/da96cc1d-20c0-47ba-9881-2a73783a20fb/00000000-0000-0000-0000-00005da72eff"
           (reference "R908") (unit 1)
@@ -3194,6 +3432,11 @@
     (pin "1" (uuid 903959b4-d64f-46f9-8af8-460cf31f2e27))
     (pin "2" (uuid b2aa85fc-ee0e-4d7c-a620-9d61e09535df))
     (instances
+      (project "psu"
+        (path "/7cbfce33-23b1-4da0-a6af-0cf31e154c00"
+          (reference "R907") (unit 1)
+        )
+      )
       (project "proteus"
         (path "/da96cc1d-20c0-47ba-9881-2a73783a20fb/00000000-0000-0000-0000-00005da72eff"
           (reference "R907") (unit 1)
@@ -3219,6 +3462,11 @@
     )
     (pin "1" (uuid 1843f3e9-402a-4a7a-bac5-5422fc68052f))
     (instances
+      (project "psu"
+        (path "/7cbfce33-23b1-4da0-a6af-0cf31e154c00"
+          (reference "#PWR0108") (unit 1)
+        )
+      )
       (project "proteus"
         (path "/da96cc1d-20c0-47ba-9881-2a73783a20fb/00000000-0000-0000-0000-00005da72eff"
           (reference "#PWR0108") (unit 1)
@@ -3244,6 +3492,11 @@
     )
     (pin "1" (uuid 4e88212f-87e5-4c9f-9f2a-fe666db99f26))
     (instances
+      (project "psu"
+        (path "/7cbfce33-23b1-4da0-a6af-0cf31e154c00"
+          (reference "#PWR0109") (unit 1)
+        )
+      )
       (project "proteus"
         (path "/da96cc1d-20c0-47ba-9881-2a73783a20fb/00000000-0000-0000-0000-00005da72eff"
           (reference "#PWR0109") (unit 1)
@@ -3276,6 +3529,11 @@
     (pin "1" (uuid aad8f4ec-cd58-4df4-a538-f742777b121d))
     (pin "2" (uuid b3be03f5-ef6d-4723-b078-938ca30485ce))
     (instances
+      (project "psu"
+        (path "/7cbfce33-23b1-4da0-a6af-0cf31e154c00"
+          (reference "C905") (unit 1)
+        )
+      )
       (project "proteus"
         (path "/da96cc1d-20c0-47ba-9881-2a73783a20fb/00000000-0000-0000-0000-00005da72eff"
           (reference "C905") (unit 1)
@@ -3308,6 +3566,11 @@
     (pin "1" (uuid 76e313bf-3f62-4764-842a-22c834eecc48))
     (pin "2" (uuid 0e630480-7f58-4df1-b044-e8b1bc3e34d8))
     (instances
+      (project "psu"
+        (path "/7cbfce33-23b1-4da0-a6af-0cf31e154c00"
+          (reference "R905") (unit 1)
+        )
+      )
       (project "proteus"
         (path "/da96cc1d-20c0-47ba-9881-2a73783a20fb/00000000-0000-0000-0000-00005da72eff"
           (reference "R905") (unit 1)
@@ -3333,6 +3596,11 @@
     )
     (pin "1" (uuid 7113e0fd-2ce0-4a2a-98f6-adbcb6835057))
     (instances
+      (project "psu"
+        (path "/7cbfce33-23b1-4da0-a6af-0cf31e154c00"
+          (reference "#PWR0223") (unit 1)
+        )
+      )
       (project "proteus"
         (path "/da96cc1d-20c0-47ba-9881-2a73783a20fb/00000000-0000-0000-0000-00005da72eff"
           (reference "#PWR0223") (unit 1)
@@ -3368,6 +3636,11 @@
     (pin "1" (uuid d23253eb-ebdb-46aa-a05a-fc69fc9ad438))
     (pin "2" (uuid 586f7848-adf4-425a-8fdf-5991fa4d51be))
     (instances
+      (project "psu"
+        (path "/7cbfce33-23b1-4da0-a6af-0cf31e154c00"
+          (reference "C902") (unit 1)
+        )
+      )
       (project "proteus"
         (path "/da96cc1d-20c0-47ba-9881-2a73783a20fb/00000000-0000-0000-0000-00005da72eff"
           (reference "C902") (unit 1)
@@ -3393,6 +3666,11 @@
     )
     (pin "1" (uuid 978b666d-c721-4158-9593-43a7a8875599))
     (instances
+      (project "psu"
+        (path "/7cbfce33-23b1-4da0-a6af-0cf31e154c00"
+          (reference "#PWR0224") (unit 1)
+        )
+      )
       (project "proteus"
         (path "/da96cc1d-20c0-47ba-9881-2a73783a20fb/00000000-0000-0000-0000-00005da72eff"
           (reference "#PWR0224") (unit 1)
@@ -3425,6 +3703,11 @@
     (pin "1" (uuid f10f79b1-9608-4798-bb54-fd2ecfd54fbf))
     (pin "2" (uuid 3b51cac5-1d2d-44b5-b346-44af66da5aa4))
     (instances
+      (project "psu"
+        (path "/7cbfce33-23b1-4da0-a6af-0cf31e154c00"
+          (reference "D901") (unit 1)
+        )
+      )
       (project "proteus"
         (path "/da96cc1d-20c0-47ba-9881-2a73783a20fb/00000000-0000-0000-0000-00005da72eff"
           (reference "D901") (unit 1)
@@ -3450,6 +3733,11 @@
     )
     (pin "1" (uuid 2d527fc4-e0b9-4ca5-8bd6-c54ca721e654))
     (instances
+      (project "psu"
+        (path "/7cbfce33-23b1-4da0-a6af-0cf31e154c00"
+          (reference "#PWR0228") (unit 1)
+        )
+      )
       (project "proteus"
         (path "/da96cc1d-20c0-47ba-9881-2a73783a20fb/00000000-0000-0000-0000-00005da72eff"
           (reference "#PWR0228") (unit 1)
@@ -3488,6 +3776,11 @@
     (pin "7" (uuid 3cf96858-5e92-4bbe-a8e0-30547ecd62bc))
     (pin "8" (uuid 1812cfb6-f716-4a79-8b78-94647eb92303))
     (instances
+      (project "psu"
+        (path "/7cbfce33-23b1-4da0-a6af-0cf31e154c00"
+          (reference "U904") (unit 1)
+        )
+      )
       (project "proteus"
         (path "/da96cc1d-20c0-47ba-9881-2a73783a20fb/00000000-0000-0000-0000-00005da72eff"
           (reference "U904") (unit 1)
@@ -3513,6 +3806,11 @@
     )
     (pin "1" (uuid 0ae020ce-05c4-43ab-8b5d-dba8e31775d9))
     (instances
+      (project "psu"
+        (path "/7cbfce33-23b1-4da0-a6af-0cf31e154c00"
+          (reference "#PWR0287") (unit 1)
+        )
+      )
       (project "proteus"
         (path "/da96cc1d-20c0-47ba-9881-2a73783a20fb/00000000-0000-0000-0000-00005da72eff"
           (reference "#PWR0287") (unit 1)
@@ -3538,6 +3836,11 @@
     )
     (pin "1" (uuid 4dd17dff-5823-4ed1-b113-11c05cb59911))
     (instances
+      (project "psu"
+        (path "/7cbfce33-23b1-4da0-a6af-0cf31e154c00"
+          (reference "#PWR0288") (unit 1)
+        )
+      )
       (project "proteus"
         (path "/da96cc1d-20c0-47ba-9881-2a73783a20fb/00000000-0000-0000-0000-00005da72eff"
           (reference "#PWR0288") (unit 1)
@@ -3563,6 +3866,11 @@
     )
     (pin "1" (uuid e59177d6-911d-4f02-90b8-491c3a8515a4))
     (instances
+      (project "psu"
+        (path "/7cbfce33-23b1-4da0-a6af-0cf31e154c00"
+          (reference "#PWR0289") (unit 1)
+        )
+      )
       (project "proteus"
         (path "/da96cc1d-20c0-47ba-9881-2a73783a20fb/00000000-0000-0000-0000-00005da72eff"
           (reference "#PWR0289") (unit 1)
@@ -3588,6 +3896,11 @@
     )
     (pin "1" (uuid e29162d7-8235-47c5-9719-797202cc04bd))
     (instances
+      (project "psu"
+        (path "/7cbfce33-23b1-4da0-a6af-0cf31e154c00"
+          (reference "#PWR0290") (unit 1)
+        )
+      )
       (project "proteus"
         (path "/da96cc1d-20c0-47ba-9881-2a73783a20fb/00000000-0000-0000-0000-00005da72eff"
           (reference "#PWR0290") (unit 1)
@@ -3613,6 +3926,11 @@
     )
     (pin "1" (uuid ef6ec762-01e0-4b19-8705-ad3c02d55ae1))
     (instances
+      (project "psu"
+        (path "/7cbfce33-23b1-4da0-a6af-0cf31e154c00"
+          (reference "#FLG0109") (unit 1)
+        )
+      )
       (project "proteus"
         (path "/da96cc1d-20c0-47ba-9881-2a73783a20fb/00000000-0000-0000-0000-00005da72eff"
           (reference "#FLG0109") (unit 1)
@@ -3648,6 +3966,11 @@
     (pin "1" (uuid 7bcb82a2-a085-44ce-855f-9dc83dc793b9))
     (pin "2" (uuid ea5e9efe-7714-4fc9-957e-0fcf0634c437))
     (instances
+      (project "psu"
+        (path "/7cbfce33-23b1-4da0-a6af-0cf31e154c00"
+          (reference "C906") (unit 1)
+        )
+      )
       (project "proteus"
         (path "/da96cc1d-20c0-47ba-9881-2a73783a20fb/00000000-0000-0000-0000-00005da72eff"
           (reference "C906") (unit 1)
@@ -3673,6 +3996,11 @@
     )
     (pin "1" (uuid 4538b057-7a99-41ed-8441-421efc3a9b4c))
     (instances
+      (project "psu"
+        (path "/7cbfce33-23b1-4da0-a6af-0cf31e154c00"
+          (reference "#PWR0227") (unit 1)
+        )
+      )
       (project "proteus"
         (path "/da96cc1d-20c0-47ba-9881-2a73783a20fb/00000000-0000-0000-0000-00005da72eff"
           (reference "#PWR0227") (unit 1)
@@ -3698,6 +4026,11 @@
     )
     (pin "1" (uuid 31b6875e-093c-475f-bdcb-4cca6bce4cbd))
     (instances
+      (project "psu"
+        (path "/7cbfce33-23b1-4da0-a6af-0cf31e154c00"
+          (reference "#PWR0310") (unit 1)
+        )
+      )
       (project "proteus"
         (path "/da96cc1d-20c0-47ba-9881-2a73783a20fb/00000000-0000-0000-0000-00005da72eff"
           (reference "#PWR0310") (unit 1)
@@ -3731,6 +4064,11 @@
     (pin "2" (uuid 4bbb3685-056a-4e54-aff6-1e3560d0eaa9))
     (pin "3" (uuid e71ace10-61f2-4a31-b4c3-49c1376fd704))
     (instances
+      (project "psu"
+        (path "/7cbfce33-23b1-4da0-a6af-0cf31e154c00"
+          (reference "U902") (unit 1)
+        )
+      )
       (project "proteus"
         (path "/da96cc1d-20c0-47ba-9881-2a73783a20fb/00000000-0000-0000-0000-00005da72eff"
           (reference "U902") (unit 1)
@@ -3763,6 +4101,11 @@
     (pin "1" (uuid 57feafe7-fed0-46be-acab-37c43510e091))
     (pin "2" (uuid d34619ed-d1c8-4352-b079-70b901c36136))
     (instances
+      (project "psu"
+        (path "/7cbfce33-23b1-4da0-a6af-0cf31e154c00"
+          (reference "R33") (unit 1)
+        )
+      )
       (project "proteus"
         (path "/da96cc1d-20c0-47ba-9881-2a73783a20fb/00000000-0000-0000-0000-00005da72eff"
           (reference "R33") (unit 1)
@@ -3799,6 +4142,11 @@
     (pin "2" (uuid e9928b9f-cf47-42cc-8b00-65a1be5b44d0))
     (pin "3" (uuid c5bf3234-2bae-4f4a-bf46-2a30198fc48f))
     (instances
+      (project "psu"
+        (path "/7cbfce33-23b1-4da0-a6af-0cf31e154c00"
+          (reference "D2") (unit 1)
+        )
+      )
       (project "proteus"
         (path "/da96cc1d-20c0-47ba-9881-2a73783a20fb/00000000-0000-0000-0000-00005da72eff"
           (reference "D2") (unit 1)
@@ -3824,6 +4172,11 @@
     )
     (pin "1" (uuid 08e9f4f2-999e-4a73-b4fa-2fb993457b88))
     (instances
+      (project "psu"
+        (path "/7cbfce33-23b1-4da0-a6af-0cf31e154c00"
+          (reference "#PWR0316") (unit 1)
+        )
+      )
       (project "proteus"
         (path "/da96cc1d-20c0-47ba-9881-2a73783a20fb/00000000-0000-0000-0000-00005da72eff"
           (reference "#PWR0316") (unit 1)
@@ -3862,6 +4215,11 @@
     (pin "7" (uuid 42538262-5210-413d-91e3-0720d6180a49))
     (pin "8" (uuid 03a3d3c4-a33b-4610-adf0-726d1ed5c25b))
     (instances
+      (project "psu"
+        (path "/7cbfce33-23b1-4da0-a6af-0cf31e154c00"
+          (reference "U6") (unit 1)
+        )
+      )
       (project "proteus"
         (path "/da96cc1d-20c0-47ba-9881-2a73783a20fb/00000000-0000-0000-0000-00005da72eff"
           (reference "U6") (unit 1)
@@ -3887,6 +4245,11 @@
     )
     (pin "1" (uuid d4b8e3d8-31a8-40bd-a564-586bd79ab6e3))
     (instances
+      (project "psu"
+        (path "/7cbfce33-23b1-4da0-a6af-0cf31e154c00"
+          (reference "#PWR0317") (unit 1)
+        )
+      )
       (project "proteus"
         (path "/da96cc1d-20c0-47ba-9881-2a73783a20fb/00000000-0000-0000-0000-00005da72eff"
           (reference "#PWR0317") (unit 1)
@@ -3912,6 +4275,11 @@
     )
     (pin "1" (uuid c309e204-a43c-407b-8b8f-26ebf647a9f1))
     (instances
+      (project "psu"
+        (path "/7cbfce33-23b1-4da0-a6af-0cf31e154c00"
+          (reference "#PWR0318") (unit 1)
+        )
+      )
       (project "proteus"
         (path "/da96cc1d-20c0-47ba-9881-2a73783a20fb/00000000-0000-0000-0000-00005da72eff"
           (reference "#PWR0318") (unit 1)
@@ -3937,6 +4305,11 @@
     )
     (pin "1" (uuid e8b144d1-1880-4226-b29f-5252edc2783e))
     (instances
+      (project "psu"
+        (path "/7cbfce33-23b1-4da0-a6af-0cf31e154c00"
+          (reference "#PWR0319") (unit 1)
+        )
+      )
       (project "proteus"
         (path "/da96cc1d-20c0-47ba-9881-2a73783a20fb/00000000-0000-0000-0000-00005da72eff"
           (reference "#PWR0319") (unit 1)
@@ -3962,6 +4335,11 @@
     )
     (pin "1" (uuid 0254d0cc-f989-4a2e-a56e-7366a5b7204c))
     (instances
+      (project "psu"
+        (path "/7cbfce33-23b1-4da0-a6af-0cf31e154c00"
+          (reference "#PWR0320") (unit 1)
+        )
+      )
       (project "proteus"
         (path "/da96cc1d-20c0-47ba-9881-2a73783a20fb/00000000-0000-0000-0000-00005da72eff"
           (reference "#PWR0320") (unit 1)
@@ -3987,6 +4365,11 @@
     )
     (pin "1" (uuid d0b7a35c-8daf-4bbf-aef7-397e79045ac9))
     (instances
+      (project "psu"
+        (path "/7cbfce33-23b1-4da0-a6af-0cf31e154c00"
+          (reference "#FLG0104") (unit 1)
+        )
+      )
       (project "proteus"
         (path "/da96cc1d-20c0-47ba-9881-2a73783a20fb/00000000-0000-0000-0000-00005da72eff"
           (reference "#FLG0104") (unit 1)
@@ -4012,6 +4395,11 @@
     )
     (pin "1" (uuid 7b1763d6-ca5e-4abd-9254-346b8dfea4c2))
     (instances
+      (project "psu"
+        (path "/7cbfce33-23b1-4da0-a6af-0cf31e154c00"
+          (reference "#PWR014") (unit 1)
+        )
+      )
       (project "proteus"
         (path "/da96cc1d-20c0-47ba-9881-2a73783a20fb/00000000-0000-0000-0000-00005da72eff"
           (reference "#PWR014") (unit 1)
@@ -4044,11 +4432,20 @@
     (pin "1" (uuid 0e6d8d7b-3d48-443e-b1a7-6122e192d83a))
     (pin "2" (uuid 3289bebc-96f0-4ea4-8e04-042833132859))
     (instances
+      (project "psu"
+        (path "/7cbfce33-23b1-4da0-a6af-0cf31e154c00"
+          (reference "C1001x1") (unit 1)
+        )
+      )
       (project "proteus"
         (path "/da96cc1d-20c0-47ba-9881-2a73783a20fb/00000000-0000-0000-0000-00005da72eff"
           (reference "C1001x1") (unit 1)
         )
       )
     )
+  )
+
+  (sheet_instances
+    (path "/" (page "1"))
   )
 )
