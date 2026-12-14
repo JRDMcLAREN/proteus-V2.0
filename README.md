@@ -38,7 +38,7 @@ TE Connectivity AMPSEAL connectors:
 
 - 1 mbit/s CAN bus
 - USB 2.0 full speed (12 mbit/s), on-board or wired to connector for sealed applications
-- [10-pin, 1.27mm Cortex debug header](http://infocenter.arm.com/help/topic/com.arm.doc.faqs/attached/13634/cortex_debug_connectors.pdf)
+- 10-pin, 2.54mm header for ST-Link programmer
 
 ## Outputs
 - 16x 4A low-side drivers
